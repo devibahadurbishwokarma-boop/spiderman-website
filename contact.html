@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Contact & Fan Survey - Spider-Man Fan Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Spider-Man Fan Portal</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="spider-man.html">Spider-Man</a></li>
+                <li><a href="green-goblin.html">Green Goblin</a></li>
+                <li><a href="doctor-octopus.html">Doctor Octopus</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Fan Survey & Feedback Form</h2>
+        <p>Please fill out our survey below to let us know your thoughts on the Spider-Verse!</p>
+
+        <form action="https://webhook.site/c3556a7e-e809-42fe-8a3e-e1009e56973c" method="POST">
+            
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+
+            <p>
+                <label for="user-email">Email Address:</label><br>
+                <input type="email" id="user-email" name="user_email" required>
+            </p>
+
+            <p>
+                <label for="user-phone">Phone Number (Format: 123-456-7890):</label><br>
+                <input type="tel" id="user-phone" name="user_phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Please enter a 10-digit phone number in the format 123-456-7890">
+            </p>
+
+            <p>
+                <label for="user-age">Age:</label><br>
+                <input type="number" id="user-age" name="user_age" min="1" max="120">
+            </p>
+
+            <p>
+                <label for="favorite-hero">Favorite Character:</label><br>
+                <select id="favorite-hero" name="favorite_hero" required>
+                    <option value="" disabled selected>-- Choose a character --</option>
+                    <option value="spiderman">Spider-Man</option>
+                    <option value="goblin">Green Goblin</option>
+                    <option value="docock">Doctor Octopus</option>
+                    <option value="miles">Miles Morales</option>
+                </select>
+            </p>
+
+            <fieldset>
+                <legend>How often do you read Spider-Man comics?</legend>
+                <p>
+                    <input type="radio" id="freq-daily" name="read_frequency" value="daily">
+                    <label for="freq-daily">Daily</label>
+                </p>
+                <p>
+                    <input type="radio" id="freq-weekly" name="read_frequency" value="weekly">
+                    <label for="freq-weekly">Weekly</label>
+                </p>
+                <p>
+                    <input type="radio" id="freq-rarely" name="read_frequency" value="rarely">
+                    <label for="freq-rarely">Rarely or Never</label>
+                </p>
+            </fieldset>
+
+            <p>
+                <label for="comments">Your Feedback / Comments:</label><br>
+                <textarea id="comments" name="comments" rows="5" cols="40"></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </p>
+
+        </form>
+
+        <section>
+            <h2>Media Gallery</h2>
+
+            <!-- Note: The image below is purely decorative as a visual divider line and contains no information for the user. Therefore, alt="" is intentionally left empty so screen readers skip reading it. -->
+            <img src="images/divider.png" alt="">
+
+            <div>
+                <h3>Featured Video Clip</h3>
+                <video controls width="320">
+                    <source src="media/clip.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div>
+                <h3>Theme Audio</h3>
+                <audio controls>
+                    <source src="media/theme.ogg" type="audio/ogg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Spider-Man Fan Site</p>
+    </footer>
+
+</body>
+</html>
